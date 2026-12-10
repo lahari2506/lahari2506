@@ -1,6 +1,6 @@
-# Hi, I'm Lahari Yella 👋
+## Hi, I'm Lahari Yella 👋
 
-🎓 **ECE Undergraduate at IIT Jodhpur**
+🎓 2nd Year ECE Undergraduate at IIT Jodhpur
 
 I'm interested in software development, problem-solving, algorithms, and building practical projects. I enjoy exploring new technologies, working on collaborative projects, and contributing to open-source communities.
 
