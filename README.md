@@ -88,7 +88,7 @@ Multi-class classification of 12 activities using wearable sensor data.
 
 - **GitHub:** [lahari2506](https://github.com/lahari2506)
 - **LinkedIn:** [Lahari Yella](https://www.linkedin.com/in/lahari-yella-628065376/)
-- **LeetCode:** [lahari2506](https://leetcode.com/u/Laharii_01/)
----
+- **LeetCode:** [Laharii_01](https://leetcode.com/u/Laharii_01/)
+
 
 *Always learning. Always building. Always improving.*
