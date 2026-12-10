@@ -48,13 +48,12 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 
 
 ### 3. Minesweeper – Grid-Based Puzzle Game
-[GitHub Repository](https://github.com/jatins02/IC-Minesweeper)
+- **Type:** Group Project
+- **Tech Stack:** C++
+- Implemented bomb-index storage using arrays.
+- Fixed win/loss detection conditions to ensure correct game outcomes.
+- **[View Project on GitHub](https://github.com/jatins02/IC-Minesweeper)
 
-Collaborative development of a Minesweeper game.
-
-- **Bomb Index Generation:** Implemented logic to generate bomb positions and store their indices in an array.
-- **Win/Loss Detection:** Fixed game-winning and game-over conditions to ensure accurate game-state detection.
-- Improved the consistency of the game's core logic.
 
 ### 4. Sensor-Based Classification – Machine Learning
 *Kaggle Project*
