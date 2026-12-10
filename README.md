@@ -40,6 +40,10 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 - Developed a traffic route simulation system using graph-based pathfinding.
 - Implemented traffic disruptions to simulate real-world road conditions.
 - **[View Project on GitHub](https://github.com/coderTanisha22/GraphAI)
+- **Contribution:** Developed the traffic disruption engine.
+- Worked on simulating disruptions in the traffic environment to model changing road conditions.
+- **[View Project on GitHub](https://github.com/chaitanya-111/RAID-summer-project)
+
 
 
 
