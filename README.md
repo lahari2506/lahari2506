@@ -61,20 +61,17 @@ Collaborative development of a Minesweeper game.
 - Generated predictions for the competition test dataset.
 - 
 
-### IML Sensor Classification
-
 Multi-class classification of 12 activities using wearable sensor data.
 
-- **Project Repository:** [Wearable Sensor Activity Classification](https://github.com/lahari2506/Wearable-Sensor-Activity-Classification)
-- **Dataset:** Training and testing data
-- **Implementation:** Final model code
+### IML Sensor Classification
+- **Project:** [Wearable Sensor Activity Classification](https://github.com/lahari2506/Wearable-Sensor-Activity-Classification)
+- **Final Code & Dataset:** Available in the repository.
 - **Kaggle Submission:** [submission.csv](https://github.com/lahari2506/Wearable-Sensor-Activity-Classification/blob/main/submission.csv)
 
-#### Results
-- **Training Accuracy:** 98%
-- **Kaggle Leaderboard Score:** 100%
-- **Leaderboard Rank:** 6th Place 🏆
-
+**Results:**
+- Training Accuracy: 98%
+- Kaggle Leaderboard TEST SCORE /ACCURACY: 100%
+- Leaderboard Rank: 6th Place 🏆
 
 ---
 
