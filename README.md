@@ -62,8 +62,6 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 - Extracted statistical and frequency-domain features from time-series sensor data.
 - Implemented a custom Random Forest classifier using NumPy.
 - Generated predictions for the competition test dataset.
-- 
-
 Multi-class classification of 12 activities using wearable sensor data.
 
 ### IML Sensor Classification
@@ -81,8 +79,8 @@ Multi-class classification of 12 activities using wearable sensor data.
 ## 📊 Problem Solving
 
 - Solving Data Structures and Algorithms problems using C++.
-- Practicing topics including arrays, trees, graphs, dynamic programming, binary search, and sliding window.
-- 340+ problems solved on LeetCode.
+- Practicing topics including arrays, trees, graphs, dynamic programming, binary search, and sliding window,two pointers.
+- 350+ problems solved on LeetCode.
 
 ---
 
@@ -90,7 +88,7 @@ Multi-class classification of 12 activities using wearable sensor data.
 
 - **GitHub:** [lahari2506](https://github.com/lahari2506)
 - **LinkedIn:** [Lahari Yella](https://www.linkedin.com/in/lahari-yella-628065376/)
-
+- **LeetCode:** [lahari2506](https://leetcode.com/u/Laharii_01/)
 ---
 
 *Always learning. Always building. Always improving.*
