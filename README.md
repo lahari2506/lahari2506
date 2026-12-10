@@ -72,7 +72,7 @@ Collaborative development of a Minesweeper game.
 
 - Solving Data Structures and Algorithms problems using C++.
 - Practicing topics including arrays, trees, graphs, dynamic programming, binary search, and sliding window.
-- 250+ problems solved on LeetCode.
+- 340+ problems solved on LeetCode.
 
 ---
 
