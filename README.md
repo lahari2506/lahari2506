@@ -41,15 +41,9 @@ Collaborative project exploring applications of AI, machine learning, deep learn
 - Worked as part of a team on a multidisciplinary project.
 - Explored the integration of graph algorithms with intelligent systems.
 
-### 3. RAID – Summer Project
-[GitHub Repository](https://github.com/chaitanya-111/RAID-summer-project)
 
-Collaborative summer project involving algorithmic problem-solving and system development.
 
-- Developed the disruption engine as part of the project.
-- Worked on implementing logic to model and handle disruptions.
-
-### 4. Minesweeper – Grid-Based Puzzle Game
+### 3. Minesweeper – Grid-Based Puzzle Game
 [GitHub Repository](https://github.com/jatins02/IC-Minesweeper)
 
 Collaborative development of a Minesweeper game.
@@ -58,7 +52,7 @@ Collaborative development of a Minesweeper game.
 - **Win/Loss Detection:** Fixed game-winning and game-over conditions to ensure accurate game-state detection.
 - Improved the consistency of the game's core logic.
 
-### 5. Sensor-Based Classification – Machine Learning
+### 4. Sensor-Based Classification – Machine Learning
 *Kaggle Project*
 
 - Performed sensor-data preprocessing, including missing-value handling and noise filtering.
