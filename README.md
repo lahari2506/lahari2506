@@ -33,12 +33,13 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 
 
 ### 2. GraphAI
-[GitHub Repository](https://github.com/coderTanisha22/GraphAI)
 
-Collaborative project exploring applications of AI, machine learning, deep learning, and graph-based techniques.
-
-- Worked as part of a team on a multidisciplinary project.
-- Explored the integration of graph algorithms with intelligent systems.
+### Traffic Route Optimizer
+- **Type:** Group Project
+- **Tech Stack:** Python, Graph Algorithms, Tkinter
+- Developed a traffic route simulation system using graph-based pathfinding.
+- Implemented traffic disruptions to simulate real-world road conditions.
+- **[View Project on GitHub](https://github.com/coderTanisha22/GraphAI)
 
 
 
