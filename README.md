@@ -26,12 +26,11 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 ## 🚀 Projects
 
 ### 1. Rubik's Cube Solver
-[GitHub Repository](https://github.com/lahari2506/rubiksCubeSolver)
+- **Type:** Individual Project
+- **Tech Stack:** Python, Pygame
+- Developed a Rubik's Cube Solver with a graphical interface using Pygame.
+- **[View Project on GitHub](https://github.com/lahari2506/rubiksCubeSolver) 
 
-An individually developed Rubik's Cube project built using Python and Pygame.
-
-- Developed a graphical interface for the Rubik's Cube.
-- Explored algorithmic approaches to cube-solving and state representation.
 
 ### 2. GraphAI
 [GitHub Repository](https://github.com/coderTanisha22/GraphAI)
