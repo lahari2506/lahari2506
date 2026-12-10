@@ -57,7 +57,7 @@ I'm interested in software development, problem-solving, algorithms, and buildin
 
 ### 4. Sensor-Based Classification – Machine Learning
 *Kaggle Project*
-
+- **Type:** Individual Project
 - Performed sensor-data preprocessing, including missing-value handling and noise filtering.
 - Extracted statistical and frequency-domain features from time-series sensor data.
 - Implemented a custom Random Forest classifier using NumPy.
