@@ -59,6 +59,22 @@ Collaborative development of a Minesweeper game.
 - Extracted statistical and frequency-domain features from time-series sensor data.
 - Implemented a custom Random Forest classifier using NumPy.
 - Generated predictions for the competition test dataset.
+- 
+
+### IML Sensor Classification
+
+Multi-class classification of 12 activities using wearable sensor data.
+
+- **Project Repository:** [Wearable Sensor Activity Classification](https://github.com/lahari2506/Wearable-Sensor-Activity-Classification)
+- **Dataset:** Training and testing data
+- **Implementation:** Final model code
+- **Kaggle Submission:** [submission.csv](https://github.com/lahari2506/Wearable-Sensor-Activity-Classification/blob/main/submission.csv)
+
+#### Results
+- **Training Accuracy:** 98%
+- **Kaggle Leaderboard Score:** 100%
+- **Leaderboard Rank:** 6th Place 🏆
+
 
 ---
 
