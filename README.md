@@ -80,7 +80,7 @@ Multi-class classification of 12 activities using wearable sensor data.
 
 - Solving Data Structures and Algorithms problems using C++.
 - Practicing topics including arrays, trees, graphs, dynamic programming, binary search, and sliding window,two pointers.
-- 350+ problems solved on LeetCode.
+
 
 ---
 
